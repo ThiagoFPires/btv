@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#0b0c0e"/>
+  <line x1="84" y1="0" x2="84" y2="1350" stroke="#1d1f22" stroke-width="1.5"/>
+  <line x1="996" y1="0" x2="996" y2="1350" stroke="#1d1f22" stroke-width="1.5"/>
+  <line x1="0" y1="168" x2="1080" y2="168" stroke="#1d1f22" stroke-width="1.5"/>
+  <line x1="0" y1="1180" x2="1080" y2="1180" stroke="#1d1f22" stroke-width="1.5"/>
+
+  <text x="120" y="122" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="22" letter-spacing="4">GUIA DO CLIENTE · PASSO 02 DE 03</text>
+
+  <rect x="140" y="245" width="800" height="470" rx="3" fill="#121417" stroke="#282c32" stroke-width="2"/>
+  <text x="190" y="315" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="19" letter-spacing="2">SUPORTE OFICIAL NO WHATSAPP</text>
+  <line x1="140" y1="345" x2="940" y2="345" stroke="#22262b" stroke-width="1.5"/>
+
+  <!-- Message Bubbles -->
+  <rect x="190" y="380" width="520" height="84" rx="3" fill="#18222d" stroke="#2d3f52" stroke-width="1.5"/>
+  <text x="220" y="418" fill="#f3f3ef" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="21">"Meu BTV B13 deu Falha na autenticação (ID)"</text>
+  <text x="220" y="446" fill="#9a9a93" font-family="JetBrains Mono, Consolas, monospace" font-size="15">FOTO DA TELA ENVIADA PELO CLIENTE</text>
+
+  <rect x="330" y="492" width="560" height="118" rx="3" fill="#0f2330" stroke="#38bdf8" stroke-width="2"/>
+  <text x="360" y="534" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="18" font-weight="700">SUPORTE OFICIAL DO BTV:</text>
+  <text x="360" y="566" fill="#f3f3ef" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="21">Segue seu Novo Acesso + Código de Atualização</text>
+  <text x="360" y="594" fill="#9a9a93" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="19">com Teste Grátis liberado na hora!</text>
+
+  <text x="540" y="668" text-anchor="middle" fill="#9a9a93" font-family="JetBrains Mono, Consolas, monospace" font-size="18" letter-spacing="1.5">ATENDIMENTO PASSO A PASSO SEM SAIR DO SOFÁ</text>
+
+  <text x="120" y="835" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="24" letter-spacing="3">02 / RECEBA SEU ACESSO / ATUALIZAÇÃO</text>
+  <text x="120" y="918" fill="#f3f3ef" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">Envie foto da TV no</text>
+  <text x="120" y="982" fill="#f3f3ef" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">nosso WhatsApp</text>
+  <text x="120" y="1060" fill="#9a9a93" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26">Nossa equipe identifica na hora se o seu caso é</text>
+  <text x="120" y="1102" fill="#9a9a93" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26">liberação de novo acesso ou atualização dos apps.</text>
+
+  <text x="120" y="1245" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="20" letter-spacing="3">DESLIZE PARA O PASSO 03 →</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#0b0c0e"/>
+  <line x1="84" y1="0" x2="84" y2="1350" stroke="#1d1f22" stroke-width="1.5"/>
+  <line x1="996" y1="0" x2="996" y2="1350" stroke="#1d1f22" stroke-width="1.5"/>
+  <line x1="0" y1="168" x2="1080" y2="168" stroke="#1d1f22" stroke-width="1.5"/>
+  <line x1="0" y1="1180" x2="1080" y2="1180" stroke="#1d1f22" stroke-width="1.5"/>
+
+  <text x="120" y="122" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="22" letter-spacing="4">GUIA DO CLIENTE · PASSO 01 DE 03</text>
+
+  <!-- Visual recreation of customer's TV screens -->
+  <rect x="140" y="235" width="800" height="485" rx="3" fill="#162144" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.55"/>
+  <text x="540" y="315" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Segoe UI, sans-serif" font-size="32" font-weight="700">Falha na autenticação.</text>
+  <text x="540" y="356" text-anchor="middle" fill="#cbd5e1" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="22">Identificação incorreta.</text>
+
+  <text x="275" y="422" fill="#ffffff" font-family="Montserrat, Segoe UI, sans-serif" font-size="22" font-weight="600">ID</text>
+  <rect x="320" y="390" width="460" height="52" rx="4" fill="#273c75" stroke="#38bdf8" stroke-width="2"/>
+
+  <rect x="365" y="464" width="350" height="44" rx="3" fill="#3b5998"/>
+  <text x="540" y="493" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="19" font-weight="600">Autenticar / Peça teste gratis!</text>
+
+  <rect x="140" y="645" width="800" height="75" fill="#0d1326"/>
+  <text x="540" y="692" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="20" letter-spacing="1.5">Marca : BTV   ·   Modelo : B13 / B11 / BX / E13</text>
+
+  <text x="120" y="835" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="24" letter-spacing="3">01 / IDENTIFIQUE A TELA DA SUA TV</text>
+  <text x="120" y="918" fill="#f3f3ef" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">Pediu "ID" ou o app</text>
+  <text x="120" y="982" fill="#f3f3ef" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">btv / Odeon parou?</text>
+  <text x="120" y="1060" fill="#9a9a93" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26">Não formate sua TV Box! Tire uma foto da tela da</text>
+  <text x="120" y="1102" fill="#9a9a93" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="26">sua TV ou olhe o Modelo no rodapé (ex: Modelo: B13).</text>
+
+  <text x="120" y="1245" fill="#38bdf8" font-family="JetBrains Mono, Consolas, monospace" font-size="20" letter-spacing="3">DESLIZE PARA O PASSO 02 →</text>
+</svg>
