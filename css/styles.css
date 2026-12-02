@@ -1644,6 +1644,123 @@ a.contact-row:hover strong {
   color: var(--text-dim);
 }
 
+/* Economic Anchor Bar & Testimonials Grid */
+.value-anchor-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 24px;
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: 2px;
+  align-items: center;
+}
+
+.value-anchor-left span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 4px;
+}
+
+.value-anchor-left strong {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(239, 68, 68, 0.7);
+}
+
+.value-anchor-right span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.value-anchor-right strong {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.testimonial-card {
+  padding: 34px 28px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--bg-alt);
+}
+
+.testimonial-meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.testimonial-status {
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.35);
+  padding: 2px 7px;
+  border-radius: 2px;
+  font-size: 0.64rem;
+}
+
+.testimonial-quote {
+  font-size: 0.94rem;
+  color: var(--text);
+  line-height: 1.68;
+}
+
+.testimonial-author {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.testimonial-author strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.testimonial-author span {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* Sticky Mobile WhatsApp Conversion Bar (Hidden on Desktop) */
+.mobile-sticky-wa {
+  display: none;
+}
+
 /* Discreet Matte Floating WhatsApp Button (Zero Neon Glow) */
 .floating-wa {
   position: fixed;
@@ -1854,6 +1971,7 @@ a.contact-row:hover strong {
   .editorial-head,
   .hero-grid,
   .mapping-showcase,
+  .value-anchor-bar,
   .faq-layout,
   .quote-wrapper {
     grid-template-columns: minmax(0, 1fr);
@@ -1861,6 +1979,7 @@ a.contact-row:hover strong {
   }
   .services-grid,
   .hardware-grid,
+  .testimonials-grid,
   .ig-feed-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1926,9 +2045,71 @@ a.contact-row:hover strong {
   .portfolio-grid,
   .services-grid,
   .hardware-grid,
+  .testimonials-grid,
   .ig-feed-grid,
   .form-row {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .footer {
+    padding-bottom: 102px;
+  }
+  .floating-wa {
+    display: none;
+  }
+  .mobile-sticky-wa {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    z-index: 96;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 15px;
+    background: rgba(12, 14, 18, 0.96);
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+    color: var(--text);
+  }
+  .mobile-sticky-left {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .mobile-sticky-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 0.64rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .mobile-sticky-left strong {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .mobile-sticky-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: var(--accent);
+    color: var(--bg);
+    border-radius: 2px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    flex-shrink: 0;
   }
   .portfolio-card.featured-wide {
     grid-column: span 1;

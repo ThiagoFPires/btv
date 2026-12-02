@@ -7,10 +7,43 @@ const SITE_CONFIG = {
   whatsappNumber: '5511921029461', // Somente dígitos: DDI (55) + DDD (11) + Número
   whatsappDisplay: '(11) 92102-9461', // Texto exibido na página
   defaultYoutubeShortId: '3RgoAjF8yrE', // ID do Short de referência
+  googleAdsConversionSendTo: '', // Opcional: ex. 'AW-XXXXXXXXX/YYYYYYYYY'
 };
 
 function buildWhatsAppUrl(message) {
   return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
+
+function trackWhatsAppLead(leadSource, messagePreview) {
+  try {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'whatsapp_lead',
+      lead_source: leadSource,
+      brand_name: SITE_CONFIG.brandName,
+      whatsapp_number: SITE_CONFIG.whatsappNumber,
+      message_preview: (messagePreview || '').slice(0, 120),
+    });
+
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'generate_lead', {
+        event_category: 'whatsapp',
+        event_label: leadSource,
+      });
+      if (SITE_CONFIG.googleAdsConversionSendTo) {
+        window.gtag('event', 'conversion', {
+          send_to: SITE_CONFIG.googleAdsConversionSendTo,
+        });
+      }
+    }
+
+    if (typeof window.fbq === 'function') {
+      window.fbq('track', 'Contact', {
+        content_name: leadSource,
+        content_category: SITE_CONFIG.brandName,
+      });
+    }
+  } catch (_) {}
 }
 
 function isDataSaverOrSlowNetwork() {
@@ -51,15 +84,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Wire quick WhatsApp triggers with custom pre-filled messages
+  // 2. Wire quick WhatsApp triggers with custom pre-filled messages + conversion tracking
   document.querySelectorAll('[data-wa-msg]').forEach((el) => {
     const msg = el.getAttribute('data-wa-msg');
+    const source =
+      el.getAttribute('data-wa-source') ||
+      (el.closest('section')?.id ? `section_${el.closest('section').id}` : el.className || 'whatsapp_cta');
     if (el.tagName === 'A') {
       el.href = buildWhatsAppUrl(msg);
       el.target = '_blank';
       el.rel = 'noopener noreferrer';
+      el.addEventListener('click', () => trackWhatsAppLead(source, msg));
     } else {
       el.addEventListener('click', () => {
+        trackWhatsAppLead(source, msg);
         window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
       });
     }
@@ -168,7 +206,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (lightboxWaBtn) {
       const defaultMsg = `Olá! Vi "${title || 'o novo sistema'}" no site do ${SITE_CONFIG.brandName} e quero liberar meu Teste Grátis.`;
-      lightboxWaBtn.href = buildWhatsAppUrl(waText || defaultMsg);
+      const finalMsg = waText || defaultMsg;
+      lightboxWaBtn.href = buildWhatsAppUrl(finalMsg);
+      lightboxWaBtn.onclick = () => trackWhatsAppLead(`lightbox_${type}`, finalMsg);
     }
 
     lightbox.classList.add('open');
@@ -506,7 +546,9 @@ document.addEventListener('DOMContentLoaded', () => {
         detalhes ? `*Observações:* ${detalhes}` : null,
       ].filter((l) => l !== null);
 
-      window.open(buildWhatsAppUrl(linhas.join('\n')), '_blank', 'noopener,noreferrer');
+      const finalFormMsg = linhas.join('\n');
+      trackWhatsAppLead('quote_form_submit', `${modelo} | ${servicosTexto}`);
+      window.open(buildWhatsAppUrl(finalFormMsg), '_blank', 'noopener,noreferrer');
     });
   }
 });

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://thiagofpires.github.io/btv/sitemap.xml
