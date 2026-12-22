@@ -7,15 +7,39 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://suportebtv.com/</loc>
+    <loc>https://www.suporteoficialbtv.com.br/o-que-houve-com-o-btv</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://suportebtv.com.br/</loc>
+    <loc>https://www.suporteoficialbtv.com.br/suporte-btv-13</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.suporteoficialbtv.com.br/erro-503-btv</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.suporteoficialbtv.com.br/falha-na-autenticacao-btv</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://suportebtv.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suportebtv.com.br/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
