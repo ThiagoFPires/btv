@@ -2158,50 +2158,95 @@ a.contact-row:hover strong {
 /* ============================================================
    TEMA BRANCO 2026-12-23 - remover este bloco inteiro (desta
    linha ate o fim do arquivo) para voltar ao tema escuro.
+   Ajuste de destaque 2026-12-23: hero com foto forte e
+   presenca visual maior, a pedido do Thiago.
    ============================================================ */
 :root{
-  --bg:#ffffff; --bg-alt:#f6f6f3; --bg-surface:#ffffff;
-  --line:#e2e2db; --line-strong:#c8c8bf;
-  --text:#171713; --text-muted:#53534c; --text-dim:#76766c;
-  --accent:#b45309; --accent-soft:rgba(217,119,6,.10); --accent-border:rgba(180,83,9,.45);
+  --bg:#ffffff; --bg-alt:#efede6; --bg-surface:#ffffff;
+  --line:#d8d5ca; --line-strong:#b3afa1;
+  --text:#141410; --text-muted:#45453e; --text-dim:#5f5f56;
+  --accent:#9a3f06; --accent-soft:rgba(217,119,6,.14); --accent-border:rgba(154,63,6,.55);
   --danger:#b91c1c;
 }
 html,body{background-color:var(--bg);color:var(--text)}
-.navbar{background:rgba(255,255,255,.92);border-bottom-color:var(--line)}
-.navbar.scrolled{background:rgba(255,255,255,.97);border-bottom-color:var(--line)}
-.btn-outline{border-color:var(--line-strong)}
+.navbar{background:rgba(255,255,255,.94);border-bottom:2px solid var(--accent-border)}
+.navbar.scrolled{background:rgba(255,255,255,.98);border-bottom-color:var(--accent)}
+.nav-links a{color:var(--text-muted);font-weight:600}
+.nav-links a:hover{color:var(--accent)}
+.btn-primary{background-color:#141410;color:#ffffff;border-color:#141410;box-shadow:0 10px 24px rgba(20,20,16,.22)}
 .btn-primary:hover{background-color:var(--accent);border-color:var(--accent);color:#fff}
-.nav-quote-btn:hover{color:#fff}
+.btn-outline{background:rgba(255,255,255,.92);color:var(--text);border:2px solid var(--text)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent);background:#ffffff}
+.nav-quote-btn{background:#128c4a;color:#fff;border-color:#128c4a}
+.nav-quote-btn svg{color:#fff}
+.nav-quote-btn:hover{background:#0e7a3f;color:#fff}
 .nav-quote-btn:hover svg{color:#fff}
-.hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.82) 0%,rgba(255,255,255,.68) 42%,rgba(255,255,255,.97) 100%)}
-.hero-official-badge{background:rgba(255,255,255,.88)}
-.hero-lead{color:rgba(23,23,19,.94)}
-.hero-description{color:rgba(23,23,19,.82)}
-.hero-device-card{background:rgba(255,255,255,.94)}
-.hero-device-card:hover{background:#ffffff}
-.hero-specs{border-top-color:rgba(23,23,19,.16)}
-.hw-card,.portfolio-thumb,.quote-form{background:var(--bg-surface)}
-.hw-thumb.hw-thumb-cover{background:#f0f0ea}
-.portfolio-thumb.thumb-portrait-stage{background:#f0f0ea}
+.section-alt{background-color:var(--bg-alt);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.editorial-head{border-top:3px solid var(--text)}
+.section-index{color:var(--accent);font-weight:700}
+.section-title{color:#11110e;font-weight:700}
+.section-subtitle{color:var(--text-muted)}
+/* Hero: foto forte, veu leve no topo e painel solido atras do texto */
+.hero{border-bottom:3px solid var(--accent)}
+.hero-media img,.hero-media video{filter:saturate(1.12) contrast(1.06)}
+.hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,.14) 38%,rgba(255,255,255,.55) 72%,rgba(255,255,255,.94) 100%)}
+.hero-official-badge{background:#141410;color:#ffb020;border:1px solid #141410;font-weight:700;box-shadow:0 8px 20px rgba(20,20,16,.28)}
+.hero-left{background:rgba(255,255,255,.94);border:1px solid var(--line);border-left:6px solid var(--accent);padding:30px 32px;box-shadow:0 24px 48px rgba(20,20,16,.24)}
+.hero-title{color:#11110e}
+.hero-title-accent{color:var(--accent)}
+.hero-lead{color:rgba(20,20,16,.96);font-weight:600}
+.hero-description{color:rgba(20,20,16,.86)}
+.hero-device-card{background:rgba(255,255,255,.96);border:1px solid var(--line-strong);border-left:5px solid var(--accent);box-shadow:0 16px 32px rgba(20,20,16,.20)}
+.hero-device-card:hover{background:#ffffff;border-color:var(--accent)}
+.hero-specs{background:rgba(255,255,255,.94);border:1px solid var(--line);border-top:4px solid var(--accent);padding:20px 24px;box-shadow:0 16px 32px rgba(20,20,16,.16)}
+.spec-item span{color:var(--accent);font-weight:700}
+.spec-item strong{color:var(--text);font-weight:700}
+/* Cards e blocos com presenca */
+.hw-card,.portfolio-thumb,.quote-form,.testimonial-card{background:var(--bg-surface);border:1px solid var(--line-strong);box-shadow:0 12px 28px rgba(20,20,16,.10)}
+.hw-card{border-top:4px solid var(--accent)}
+.hw-card:hover{border-color:var(--accent);box-shadow:0 18px 36px rgba(20,20,16,.16)}
+.hw-thumb.hw-thumb-cover{background:#e9e6dc}
+.portfolio-thumb.thumb-portrait-stage{background:#e9e6dc}
 .portfolio-thumb.thumb-portrait-stage img{border-left-color:var(--line);border-right-color:var(--line)}
-.diag-corner-badge,.compare-badge{background:rgba(255,255,255,.92);border-color:rgba(23,23,19,.18)}
-.diag-corner-badge.is-alert{color:#b91c1c}
+.hw-tag,.portfolio-tag{color:var(--accent);font-weight:700}
+.hw-body{border-top:2px solid var(--line)}
+.hw-cta{color:var(--accent);font-weight:700}
+.filter-btn{color:var(--text-muted);font-weight:600}
+.filter-btn.active{color:var(--accent);border-bottom:3px solid var(--accent)}
+.diag-corner-badge,.compare-badge{background:rgba(255,255,255,.95);border:1px solid var(--line-strong);color:var(--text);font-weight:700}
+.diag-corner-badge.is-alert{color:#b91c1c;border-color:rgba(185,28,28,.55)}
+.diag-corner-badge.is-ok{color:#0e7a3f;border-color:rgba(14,122,63,.55)}
 .compare-badge-before{color:#b91c1c}
-.play-circle{background:rgba(255,255,255,.9);border-color:rgba(23,23,19,.3)}
-.mapping-visual{background:#f0f0ea}
-.compare-handle{background:rgba(255,255,255,.95)}
-.ig-avatar{background:#f0f0ea}
-.ig-carousel-stage{background:#ecece6}
-.ig-type-icon{background:rgba(255,255,255,.9)}
-.carousel-nav-btn{border-color:rgba(23,23,19,.25);background:rgba(255,255,255,.9)}
-.carousel-dots{background:rgba(255,255,255,.88)}
-.carousel-dot{background:rgba(23,23,19,.3)}
-.chip-btn:hover{border-color:var(--line-strong)}
-.floating-wa{background:#128c4a;color:#fff;border-color:#128c4a}
+.compare-badge-after{color:#0e7a3f}
+.play-circle{background:rgba(255,255,255,.94);border:2px solid var(--accent);color:var(--accent)}
+.mapping-visual{background:#e9e6dc;border:1px solid var(--line-strong)}
+.compare-handle{background:#ffffff;border:2px solid var(--accent);color:var(--accent)}
+.ig-avatar{background:#e9e6dc}
+.ig-carousel-stage{background:#e3e0d4}
+.ig-type-icon{background:rgba(255,255,255,.94);color:var(--accent)}
+.carousel-nav-btn{border:1px solid var(--line-strong);background:rgba(255,255,255,.95);color:var(--text)}
+.carousel-dots{background:rgba(255,255,255,.92)}
+.carousel-dot{background:rgba(20,20,16,.35)}
+.carousel-dot.active{background:var(--accent)}
+.faq-item{border-top:2px solid var(--line)}
+.faq-num{color:var(--accent);font-weight:700}
+.faq-question{color:var(--text);font-weight:700}
+.faq-icon{color:var(--accent)}
+.chip-btn{border:1px solid var(--line-strong);color:var(--text-muted);background:#ffffff}
+.chip-btn:hover{border-color:var(--accent);color:var(--accent)}
+.chip-btn.selected{background:var(--accent);border-color:var(--accent);color:#ffffff}
+.footer{background:#141410;color:#f3f3ef;border-top:4px solid var(--accent)}
+.footer-col-label{color:#ffb020}
+.footer-links a{color:rgba(243,243,239,.82)}
+.footer-links a:hover{color:#ffb020}
+.footer-bottom{border-top-color:rgba(255,255,255,.18);color:rgba(243,243,239,.66)}
+.floating-wa{background:#128c4a;color:#fff;border:2px solid #0e7a3f;box-shadow:0 14px 30px rgba(14,122,63,.38)}
 .floating-wa:hover{background:#0e7a3f;color:#fff;border-color:#0e7a3f}
 .lightbox-close{color:#fff}
 @media (max-width:768px){
   .nav-links{background:#ffffff}
-  .mobile-sticky-wa{background:rgba(255,255,255,.97)}
-  .mobile-sticky-cta{background:#128c4a;color:#fff}
+  .hero-left{padding:22px 20px}
+  .hero-specs{padding:16px 18px}
+  .mobile-sticky-wa{background:rgba(255,255,255,.98);border-top:2px solid var(--line-strong)}
+  .mobile-sticky-cta{background:#128c4a;color:#fff;font-weight:700}
 }
