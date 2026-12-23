@@ -10,6 +10,15 @@ const SITE_CONFIG = {
   googleAdsConversionSendTo: '', // Opcional: ex. 'AW-XXXXXXXXX/YYYYYYYYY'
 };
 
+// Nos domínios suportebtv.com e suportebtv.com.br o atendimento é outro número.
+// O domínio principal suporteoficialbtv.com.br mantém o número acima.
+const ALT_WHATSAPP_HOSTS = ['suportebtv.com', 'www.suportebtv.com', 'suportebtv.com.br', 'www.suportebtv.com.br'];
+const IS_ALT_WHATSAPP_HOST = ALT_WHATSAPP_HOSTS.includes(window.location.hostname);
+if (IS_ALT_WHATSAPP_HOST) {
+  SITE_CONFIG.whatsappNumber = '5511998310750';
+  SITE_CONFIG.whatsappDisplay = '(11) 99831-0750';
+}
+
 function buildWhatsAppUrl(message) {
   return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
@@ -59,6 +68,19 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-config-wa-display]').forEach((el) => {
     el.textContent = SITE_CONFIG.whatsappDisplay;
   });
+
+  // Nos domínios alternativos, troca também o número escrito nos textos da página.
+  if (IS_ALT_WHATSAPP_HOST) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach((node) => {
+      if (node.parentElement && node.parentElement.closest('script, style')) return;
+      if (node.nodeValue.includes('(11) 92102-9461')) {
+        node.nodeValue = node.nodeValue.split('(11) 92102-9461').join('(11) 99831-0750');
+      }
+    });
+  }
 
   // 1. Sticky Navbar & Mobile Menu
   const navbar = document.getElementById('navbar');
