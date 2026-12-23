@@ -2201,7 +2201,10 @@ html.tema-branco .section-title{color:#111111;font-weight:700}
 html.tema-branco .section-subtitle{color:var(--text-muted)}
 /* Hero: foto forte, veu leve no topo e painel solido atras do texto */
 html.tema-branco .hero{border-bottom:3px solid var(--accent)}
-html.tema-branco .hero-media img,html.tema-branco .hero-media video{filter:saturate(1.12) contrast(1.06)}
+/* Hero dominios brancos: imagem nova sala clara (principal mantem a antiga) */
+html.tema-branco .hero-media{background:url("../assets/img/hero-btv-sala-clara.svg") center/cover no-repeat}
+html.tema-branco .hero-media img{opacity:0}
+html.tema-branco .hero-media video{filter:saturate(1.12) contrast(1.06)}
 html.tema-branco .hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,.14) 38%,rgba(255,255,255,.55) 72%,rgba(255,255,255,.94) 100%)}
 html.tema-branco .hero-official-badge{background:#111111;color:#4ade80;border:1px solid #111111;font-weight:700;box-shadow:0 8px 20px rgba(17,17,17,.28)}
 html.tema-branco .hero-left{background:rgba(255,255,255,.94);border:1px solid var(--line);border-left:6px solid var(--accent);padding:30px 32px;box-shadow:0 24px 48px rgba(17,17,17,.24)}
