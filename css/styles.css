@@ -2154,3 +2154,54 @@ a.contact-row:hover strong {
     font-size: 0.5rem;
   }
 }
+
+/* ============================================================
+   TEMA BRANCO 2026-12-23 - remover este bloco inteiro (desta
+   linha ate o fim do arquivo) para voltar ao tema escuro.
+   ============================================================ */
+:root{
+  --bg:#ffffff; --bg-alt:#f6f6f3; --bg-surface:#ffffff;
+  --line:#e2e2db; --line-strong:#c8c8bf;
+  --text:#171713; --text-muted:#53534c; --text-dim:#76766c;
+  --accent:#b45309; --accent-soft:rgba(217,119,6,.10); --accent-border:rgba(180,83,9,.45);
+  --danger:#b91c1c;
+}
+html,body{background-color:var(--bg);color:var(--text)}
+.navbar{background:rgba(255,255,255,.92);border-bottom-color:var(--line)}
+.navbar.scrolled{background:rgba(255,255,255,.97);border-bottom-color:var(--line)}
+.btn-outline{border-color:var(--line-strong)}
+.btn-primary:hover{background-color:var(--accent);border-color:var(--accent);color:#fff}
+.nav-quote-btn:hover{color:#fff}
+.nav-quote-btn:hover svg{color:#fff}
+.hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.82) 0%,rgba(255,255,255,.68) 42%,rgba(255,255,255,.97) 100%)}
+.hero-official-badge{background:rgba(255,255,255,.88)}
+.hero-lead{color:rgba(23,23,19,.94)}
+.hero-description{color:rgba(23,23,19,.82)}
+.hero-device-card{background:rgba(255,255,255,.94)}
+.hero-device-card:hover{background:#ffffff}
+.hero-specs{border-top-color:rgba(23,23,19,.16)}
+.hw-card,.portfolio-thumb,.quote-form{background:var(--bg-surface)}
+.hw-thumb.hw-thumb-cover{background:#f0f0ea}
+.portfolio-thumb.thumb-portrait-stage{background:#f0f0ea}
+.portfolio-thumb.thumb-portrait-stage img{border-left-color:var(--line);border-right-color:var(--line)}
+.diag-corner-badge,.compare-badge{background:rgba(255,255,255,.92);border-color:rgba(23,23,19,.18)}
+.diag-corner-badge.is-alert{color:#b91c1c}
+.compare-badge-before{color:#b91c1c}
+.play-circle{background:rgba(255,255,255,.9);border-color:rgba(23,23,19,.3)}
+.mapping-visual{background:#f0f0ea}
+.compare-handle{background:rgba(255,255,255,.95)}
+.ig-avatar{background:#f0f0ea}
+.ig-carousel-stage{background:#ecece6}
+.ig-type-icon{background:rgba(255,255,255,.9)}
+.carousel-nav-btn{border-color:rgba(23,23,19,.25);background:rgba(255,255,255,.9)}
+.carousel-dots{background:rgba(255,255,255,.88)}
+.carousel-dot{background:rgba(23,23,19,.3)}
+.chip-btn:hover{border-color:var(--line-strong)}
+.floating-wa{background:#128c4a;color:#fff;border-color:#128c4a}
+.floating-wa:hover{background:#0e7a3f;color:#fff;border-color:#0e7a3f}
+.lightbox-close{color:#fff}
+@media (max-width:768px){
+  .nav-links{background:#ffffff}
+  .mobile-sticky-wa{background:rgba(255,255,255,.97)}
+  .mobile-sticky-cta{background:#128c4a;color:#fff}
+}
