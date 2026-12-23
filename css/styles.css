@@ -2173,6 +2173,12 @@ html,body{background-color:var(--bg);color:var(--text)}
 .navbar.scrolled{background:rgba(255,255,255,.98);border-bottom-color:var(--accent)}
 .nav-links a{color:var(--text-muted);font-weight:600}
 .nav-links a:hover{color:var(--accent)}
+/* Logo: tracos claros feitos para fundo escuro; na navbar branca escurecem (rodape escuro mantem a original) */
+.navbar .brand-icon-svg rect{stroke:#141410;stroke-width:2.6}
+.navbar .brand-icon-svg line,.navbar .brand-icon-svg polyline,.navbar .brand-icon-svg circle[fill="none"]{stroke:#141410}
+.navbar .brand-icon-svg polygon,.navbar .brand-icon-svg circle[fill="#38bdf8"]{fill:#0284c7}
+.navbar .brand-wordmark-main{color:#11110e}
+.navbar .brand-wordmark-sub{color:var(--accent);font-weight:700}
 .btn-primary{background-color:#141410;color:#ffffff;border-color:#141410;box-shadow:0 10px 24px rgba(20,20,16,.22)}
 .btn-primary:hover{background-color:var(--accent);border-color:var(--accent);color:#fff}
 .btn-outline{background:rgba(255,255,255,.92);color:var(--text);border:2px solid var(--text)}
