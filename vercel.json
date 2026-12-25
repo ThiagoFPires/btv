@@ -30,7 +30,7 @@
           "value": "suportebtv.com"
         }
       ],
-      "destination": "/sites/com/index.html"
+      "destination": "/sites/com/"
     },
     {
       "source": "/sitemap.xml",
@@ -60,7 +60,7 @@
           "value": "suportebtv.com"
         }
       ],
-      "destination": "/sites/com/:page.html"
+      "destination": "/sites/com/:page"
     },
     {
       "source": "/",
@@ -70,7 +70,7 @@
           "value": "www.suportebtv.com"
         }
       ],
-      "destination": "/sites/com/index.html"
+      "destination": "/sites/com/"
     },
     {
       "source": "/sitemap.xml",
@@ -100,7 +100,7 @@
           "value": "www.suportebtv.com"
         }
       ],
-      "destination": "/sites/com/:page.html"
+      "destination": "/sites/com/:page"
     },
     {
       "source": "/",
@@ -110,7 +110,7 @@
           "value": "suportebtv.com.br"
         }
       ],
-      "destination": "/sites/combr/index.html"
+      "destination": "/sites/combr/"
     },
     {
       "source": "/sitemap.xml",
@@ -140,7 +140,7 @@
           "value": "suportebtv.com.br"
         }
       ],
-      "destination": "/sites/combr/:page.html"
+      "destination": "/sites/combr/:page"
     },
     {
       "source": "/",
@@ -150,7 +150,7 @@
           "value": "www.suportebtv.com.br"
         }
       ],
-      "destination": "/sites/combr/index.html"
+      "destination": "/sites/combr/"
     },
     {
       "source": "/sitemap.xml",
@@ -180,7 +180,7 @@
           "value": "www.suportebtv.com.br"
         }
       ],
-      "destination": "/sites/combr/:page.html"
+      "destination": "/sites/combr/:page"
     },
     {
       "source": "/",
@@ -190,7 +190,7 @@
           "value": "www.suporteoficialbtv.com.br"
         }
       ],
-      "destination": "/sites/principal/index.html"
+      "destination": "/sites/principal/"
     },
     {
       "source": "/sitemap.xml",
@@ -220,7 +220,7 @@
           "value": "www.suporteoficialbtv.com.br"
         }
       ],
-      "destination": "/sites/principal/:page.html"
+      "destination": "/sites/principal/:page"
     },
     {
       "source": "/",
@@ -230,7 +230,7 @@
           "value": "suporteoficialbtv.com.br"
         }
       ],
-      "destination": "/sites/principal/index.html"
+      "destination": "/sites/principal/"
     },
     {
       "source": "/sitemap.xml",
@@ -260,7 +260,7 @@
           "value": "suporteoficialbtv.com.br"
         }
       ],
-      "destination": "/sites/principal/:page.html"
+      "destination": "/sites/principal/:page"
     },
     {
       "source": "/",
@@ -270,7 +270,7 @@
           "value": "btv-zeta.vercel.app"
         }
       ],
-      "destination": "/sites/principal/index.html"
+      "destination": "/sites/principal/"
     },
     {
       "source": "/sitemap.xml",
@@ -300,11 +300,11 @@
           "value": "btv-zeta.vercel.app"
         }
       ],
-      "destination": "/sites/principal/:page.html"
+      "destination": "/sites/principal/:page"
     },
     {
       "source": "/",
-      "destination": "/sites/principal/index.html"
+      "destination": "/sites/principal/"
     },
     {
       "source": "/sitemap.xml",
@@ -316,7 +316,7 @@
     },
     {
       "source": "/:page",
-      "destination": "/sites/principal/:page.html"
+      "destination": "/sites/principal/:page"
     }
   ]
 }
