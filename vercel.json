@@ -20,5 +20,303 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/:page.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com"
+        }
+      ],
+      "destination": "/sites/com/:page.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/:page.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suportebtv.com.br"
+        }
+      ],
+      "destination": "/sites/combr/:page.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/:page.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "suporteoficialbtv.com.br"
+        }
+      ],
+      "destination": "/sites/principal/:page.html"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "btv-zeta.vercel.app"
+        }
+      ],
+      "destination": "/sites/principal/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "btv-zeta.vercel.app"
+        }
+      ],
+      "destination": "/sites/principal/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "btv-zeta.vercel.app"
+        }
+      ],
+      "destination": "/sites/principal/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "has": [
+        {
+          "type": "host",
+          "value": "btv-zeta.vercel.app"
+        }
+      ],
+      "destination": "/sites/principal/:page.html"
+    },
+    {
+      "source": "/",
+      "destination": "/sites/principal/index.html"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sites/principal/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/sites/principal/robots.txt"
+    },
+    {
+      "source": "/:page",
+      "destination": "/sites/principal/:page.html"
+    }
   ]
 }
